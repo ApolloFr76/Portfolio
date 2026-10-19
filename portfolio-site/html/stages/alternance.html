@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alternance | Clément Place – Portfolio</title>
+  <link rel="icon" type="image/svg+xml" href="../../images/favicon-cp.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../style/style.css">
+</head>
+<body>
+
+<div class="bg-layer"></div>
+<div class="bg-overlay"></div>
+
+<!-- ══ NAVBAR ══ -->
+<nav>
+  <a href="../../../index.html" class="nav-brand">CP<span>.</span></a>
+  <ul class="nav-links">
+    <li><a href="../../../index.html">Accueil</a></li>
+    <li><a href="../veille/veille.html">Veille</a></li>
+    <li><a href="stages.html" class="active">Stages / Alternances</a></li>
+    <li><a href="../realisations/realisations.html">Réalisations Professionnelles</a></li>
+    <li><a href="../rectorat/rectorat.html">Rectorat</a></li>
+  </ul>
+</nav>
+
+<main>
+  <section class="section active stage-detail-page" style="display: block;">
+    <div class="container">
+      <!-- Back button -->
+      <a href="stages.html" style="display: inline-flex; align-items: center; gap: 0.5rem; color: var(--accent); text-decoration: none; margin-bottom: 2rem; font-size: 0.9rem; transition: all 0.2s;" onmouseover="this.style.gap='0.75rem'" onmouseout="this.style.gap='0.5rem'">
+        ← Retour aux stages
+      </a>
+
+      <img src="../../images/Alternance/cpl_alternance_logo_grifc.png" alt="Logo GRIFC" class="alt-logo fade-in">
+
+      <h1 class="section-title fade-in">Mon Alternance<span> – GRIFC</span></h1>
+      <p class="section-subtitle fade-in">Les projets sur lesquels je travaille actuellement en entreprise</p>
+
+      <!-- Informations générales -->
+      <div class="card fade-in" style="margin-bottom: 2.5rem;">
+        <h3>Informations Générales</h3>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem;">
+          <div>
+            <p style="font-size: 0.75rem; color: var(--accent); text-transform: uppercase; font-weight: 700; letter-spacing: 0.1em; margin-bottom: 0.5rem;">Entreprise</p>
+            <p style="font-size: 1rem; color: var(--white); margin-bottom: 1.5rem;">GRIFC – Éditeur de logiciels pour la distribution automobile</p>
+
+            <p style="font-size: 0.75rem; color: var(--accent); text-transform: uppercase; font-weight: 700; letter-spacing: 0.1em; margin-bottom: 0.5rem;">Localisation</p>
+            <p style="font-size: 1rem; color: var(--white);">1703 Route de Gournay, 76160 Préaux</p>
+          </div>
+          <div>
+            <p style="font-size: 0.75rem; color: var(--accent); text-transform: uppercase; font-weight: 700; letter-spacing: 0.1em; margin-bottom: 0.5rem;">Période</p>
+            <p style="font-size: 1rem; color: var(--white); margin-bottom: 1.5rem;">Septembre 2026 – en cours</p>
+
+            <p style="font-size: 0.75rem; color: var(--accent); text-transform: uppercase; font-weight: 700; letter-spacing: 0.1em; margin-bottom: 0.5rem;">Tuteur</p>
+            <p style="font-size: 1rem; color: var(--white);">Ludovic Langlois</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Description -->
+      <div class="card fade-in" style="margin-bottom: 2.5rem;">
+        <h3>Description de l'Alternance</h3>
+        <p class="content-text" style="color: var(--white80); line-height: 1.7; margin-bottom: 1rem;">
+          GRIFC conçoit des logiciels pour les acteurs de la distribution de pièces automobiles. L'équipe réunit deux expertises : des spécialistes de la conception logicielle et des professionnels du secteur automobile, pour proposer des outils pensés à partir des contraintes du terrain.
+        </p>
+        <p class="content-text" style="color: var(--white80); line-height: 1.7; margin-bottom: 1rem;">
+          L'entreprise édite plusieurs solutions : <strong style="color: var(--white);">Inauto</strong>, un ERP dédié aux magasins de pièces détachées (stocks, commandes, ventes, livraisons, facturation et comptabilité) ; <strong style="color: var(--white);">Sam</strong>, son extension mobile pour l'atelier et l'entrepôt ; et <strong style="color: var(--white);">Autoref</strong>, un webshop permettant aux professionnels de la réparation de consulter le catalogue et de passer commande.
+        </p>
+        <p class="content-text" style="color: var(--white80); line-height: 1.7;">
+          GRIFC privilégie l'open source pour garantir son indépendance et maîtriser les coûts, et chaque évolution développée pour un client profite à l'ensemble des utilisateurs. L'entreprise travaille aujourd'hui sur l'intelligence artificielle et la mobilité. C'est dans ce contexte que j'effectue mon alternance, en participant au développement de ces solutions.
+        </p>
+      </div>
+
+      <!-- Galerie -->
+      <div class="card fade-in" style="margin-bottom: 2.5rem;">
+        <h3>Présentation de l'Entreprise en Images</h3>
+        <div class="stage-gallery" style="margin-top: 1rem;">
+          <!-- Exemple à dupliquer :
+          <article class="stage-shot">
+            <img src="../../images/Alternance/nom_image.png" alt="Description" loading="lazy">
+            <h4>Titre de la capture</h4>
+            <p>Extrait / explication de la capture.</p>
+          </article>
+          -->
+          <article class="stage-shot">
+            <img src="../../images/Alternance/cpl_alternance_locaux_grifc.png" alt="Locaux de GRIFC à Préaux" loading="lazy">
+            <h4>Locaux de GRIFC</h4>
+            <p>Vue extérieure des locaux de l'entreprise, situés 1703 Route de Gournay à Préaux.</p>
+          </article>
+          <article class="stage-shot">
+            <img src="../../images/Alternance/cpl_alternance_equipe_grifc.png" alt="L'équipe GRIFC" loading="lazy">
+            <h4>L'équipe GRIFC</h4>
+            <p>Une équipe à double expertise : des experts de la distribution automobile (Philippe, Ronald) et des spécialistes du logiciel (web, intégration système / IA, bases de données, mobile et front-end).</p>
+          </article>
+
+          <article class="stage-shot">
+            <img src="../../images/Alternance/cpl_alternance_inauto_connexion.png" alt="Page de connexion Inauto" loading="lazy">
+            <h4>Inauto – Page de connexion</h4>
+            <p>Écran de connexion d'Inauto, l'ERP de GRIFC dédié aux magasins de pièces détachées : stocks, commandes, ventes, livraisons, facturation et comptabilité.</p>
+          </article>
+
+          <article class="stage-shot">
+            <img src="../../images/Alternance/cpl_alternance_autoref_accueil.png" alt="Page d'accueil Autoref" loading="lazy">
+            <h4>Autoref – Webshop</h4>
+            <p>Page d'accueil d'Autoref, le webshop des professionnels de la réparation : recherche de pièces par immatriculation, VIN ou modèle, documents, devis clients et gestion du parc.</p>
+          </article>
+        </div>
+      </div>
+
+      <!-- Projets -->
+      <div class="card fade-in" style="margin-bottom: 2.5rem;">
+        <h3>Projets en Cours</h3>
+        <div class="alt-projects">
+          <!-- Projet 1 : R.IN.A -->
+          <article class="alt-project">
+            <div class="alt-project-head">
+              <h4>R.IN.A – Refonte d'une fonctionnalité d'Inauto</h4>
+              <span class="alt-status">En cours</span>
+            </div>
+            <p class="alt-project-desc">R.IN.A est une fonctionnalité de l'ERP Inauto qui permet de rechercher des documents et des tables dans la base de données. Celle-ci est organisée en plusieurs schémas, eux-mêmes divisés en plusieurs tables : R.IN.A permet de naviguer dans cette structure et de retrouver rapidement l'information.</p>
+            <p class="alt-project-desc">Développée à l'origine en PHP, la fonctionnalité doit être entièrement refaite en JavaScript avec Vue CLI. Ma mission : analyser le fonctionnement de l'existant, reconstruire l'interface sous forme de composants Vue, puis vérifier que la nouvelle version reproduit fidèlement le comportement d'origine.</p>
+            <div class="alt-tags">
+              <span class="skill-tag">PHP (existant)</span>
+              <span class="skill-tag">JavaScript</span>
+              <span class="skill-tag">Vue.js</span>
+              <span class="skill-tag">Vue CLI</span>
+              <span class="skill-tag">Base de données</span>
+            </div>
+
+            <div class="alt-project-body">
+              <!-- Compétences débloquées (colonne gauche) -->
+              <div class="alt-skills">
+                <p class="alt-skills-label">Compétences débloquées</p>
+                <div class="alt-skill-card">
+                  <p class="alt-skill-code">B1.4</p>
+                  <p class="alt-skill-name">Travailler en mode projet</p>
+                  <ul>
+                    <li>Analyser les objectifs et les modalités d'organisation d'un projet</li>
+                    <li>Planifier les activités</li>
+                  </ul>
+                </div>
+                <div class="alt-skill-card">
+                  <p class="alt-skill-code">B1.5</p>
+                  <p class="alt-skill-name">Mettre à disposition des utilisateurs un service informatique</p>
+                  <ul>
+                    <li>Réaliser les tests d'intégration et d'acceptation d'un service</li>
+                    <li>Déployer un service</li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- Carrousel d'images (colonne droite) -->
+              <div class="alt-carousel">
+                <div class="alt-carousel-track">
+                  <!-- Image à dupliquer :
+                  <figure class="alt-slide">
+                    <img src="../../images/Alternance/nom_image.png" alt="Description" loading="lazy">
+                    <figcaption>Petite description de l'image.</figcaption>
+                  </figure>
+                  -->
+                  <figure class="alt-slide">
+                    <div class="alt-shot-placeholder">📷 Image 1</div>
+                    <figcaption>Petite description de l'image 1.</figcaption>
+                  </figure>
+                  <figure class="alt-slide">
+                    <div class="alt-shot-placeholder">📷 Image 2</div>
+                    <figcaption>Petite description de l'image 2.</figcaption>
+                  </figure>
+                  <figure class="alt-slide">
+                    <div class="alt-shot-placeholder">📷 Image 3</div>
+                    <figcaption>Petite description de l'image 3.</figcaption>
+                  </figure>
+                  <figure class="alt-slide">
+                    <div class="alt-shot-placeholder">📷 Image 4</div>
+                    <figcaption>Petite description de l'image 4.</figcaption>
+                  </figure>
+                </div>
+                <button class="alt-carousel-btn prev" type="button" aria-label="Image précédente">‹</button>
+                <button class="alt-carousel-btn next" type="button" aria-label="Image suivante">›</button>
+                <div class="alt-carousel-dots"></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Projet 2 -->
+          <article class="alt-project">
+            <div class="alt-project-head">
+              <h4>Projet 2</h4>
+              <span class="alt-status">En cours</span>
+            </div>
+            <p class="alt-project-desc">Description du projet : objectif, contexte, rôle tenu et résultats obtenus.</p>
+            <div class="alt-tags">
+              <span class="skill-tag">Techno</span>
+              <span class="skill-tag">Outil</span>
+            </div>
+
+            <div class="alt-project-body">
+              <!-- Compétences débloquées (colonne gauche) -->
+              <div class="alt-skills">
+                <p class="alt-skills-label">Compétences débloquées</p>
+                <div class="alt-skill-card">
+                  <p class="alt-skill-code">B1.1</p>
+                  <p class="alt-skill-name">Gérer le patrimoine informatique</p>
+                  <ul>
+                    <li>Compétence travaillée sur ce projet</li>
+                  </ul>
+                </div>
+                <div class="alt-skill-card">
+                  <p class="alt-skill-code">B1.4</p>
+                  <p class="alt-skill-name">Travailler en mode projet</p>
+                  <ul>
+                    <li>Compétence travaillée sur ce projet</li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- Carrousel d'images (colonne droite) -->
+              <div class="alt-carousel">
+                <div class="alt-carousel-track">
+                  <!-- Image à dupliquer :
+                  <figure class="alt-slide">
+                    <img src="../../images/Alternance/nom_image.png" alt="Description" loading="lazy">
+                    <figcaption>Petite description de l'image.</figcaption>
+                  </figure>
+                  -->
+                  <figure class="alt-slide">
+                    <div class="alt-shot-placeholder">📷 Image 1</div>
+                    <figcaption>Petite description de l'image 1.</figcaption>
+                  </figure>
+                  <figure class="alt-slide">
+                    <div class="alt-shot-placeholder">📷 Image 2</div>
+                    <figcaption>Petite description de l'image 2.</figcaption>
+                  </figure>
+                  <figure class="alt-slide">
+                    <div class="alt-shot-placeholder">📷 Image 3</div>
+                    <figcaption>Petite description de l'image 3.</figcaption>
+                  </figure>
+                  <figure class="alt-slide">
+                    <div class="alt-shot-placeholder">📷 Image 4</div>
+                    <figcaption>Petite description de l'image 4.</figcaption>
+                  </figure>
+                </div>
+                <button class="alt-carousel-btn prev" type="button" aria-label="Image précédente">‹</button>
+                <button class="alt-carousel-btn next" type="button" aria-label="Image suivante">›</button>
+                <div class="alt-carousel-dots"></div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Bilan -->
+      <div class="card fade-in">
+        <h3>Bilan et Réflexion</h3>
+        <p class="content-text" style="color: var(--white80); line-height: 1.7;">
+          Bilan de l'alternance à compléter au fil de l'année.
+        </p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script>
+  document.querySelectorAll('.alt-carousel').forEach(function (carousel) {
+    var track = carousel.querySelector('.alt-carousel-track');
+    var slides = carousel.querySelectorAll('.alt-slide');
+    var dots = carousel.querySelector('.alt-carousel-dots');
+    var index = 0;
+
+    slides.forEach(function (_, i) {
+      var dot = document.createElement('button');
+      dot.type = 'button';
+      dot.setAttribute('aria-label', 'Image ' + (i + 1));
+      dot.addEventListener('click', function () { show(i); });
+      dots.appendChild(dot);
+    });
+
+    function show(i) {
+      index = (i + slides.length) % slides.length;
+      track.style.transform = 'translateX(-' + index * 100 + '%)';
+      dots.querySelectorAll('button').forEach(function (d, j) {
+        d.classList.toggle('active', j === index);
+      });
+    }
+
+    carousel.querySelector('.prev').addEventListener('click', function () { show(index - 1); });
+    carousel.querySelector('.next').addEventListener('click', function () { show(index + 1); });
+    show(0);
+  });
+</script>
+<script src="../../scrolltop.js"></script>
+
+</body>
+</html>

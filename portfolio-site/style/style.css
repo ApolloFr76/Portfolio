@@ -657,6 +657,24 @@ main { position: relative; z-index: 10; }
   border-color: var(--accent);
   background: var(--white10);
 }
+.stage-card-link {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-decoration: none;
+  color: inherit;
+}
+.stage-card-link .stage-placeholder { align-self: stretch; }
+.stage-doc-link {
+  display: inline-block;
+  margin-top: 0.9rem;
+  font-size: 0.78rem;
+  color: var(--white50);
+  text-decoration: none;
+  border-bottom: 1px dashed var(--white20);
+  transition: color 0.2s, border-color 0.2s;
+}
+.stage-doc-link:hover { color: var(--accent); border-color: var(--accent); }
 .stage-badge {
   display: inline-block;
   padding: 0.25rem 0.75rem;
@@ -743,6 +761,214 @@ main { position: relative; z-index: 10; }
 .stage-detail-page .content-text {
   font-size: 1.05rem;
 }
+
+/* ── Alternance ── */
+.section-title-spaced { margin-top: 4rem; }
+.alternance-card { grid-column: 1 / -1; }
+
+/* Logo GRIFC (noir sur blanc) affiché en blanc sur le fond sombre */
+.alt-logo,
+.stage-card img.alt-logo-icon {
+  filter: invert(1);
+  mix-blend-mode: screen;
+}
+.alt-logo {
+  display: block;
+  height: 64px;
+  width: auto;
+  margin-bottom: 1.5rem;
+}
+.stage-card img.alt-logo-icon {
+  width: auto;
+  height: 48px;
+  background: none;
+  padding: 0;
+  border-radius: 0;
+}
+
+.alt-projects {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  margin-top: 1.5rem;
+}
+.alt-project {
+  background: var(--white05);
+  border: 1px solid var(--glass-border);
+  border-left: 3px solid var(--accent);
+  border-radius: 0 16px 16px 0;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  transition: border-color 0.2s;
+}
+.alt-project:hover { border-color: var(--accent2); }
+.alt-project-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+.alt-project h4 {
+  font-family: 'Syne', sans-serif;
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: var(--white);
+}
+.alt-status {
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+  color: var(--accent);
+  border: 1px solid var(--accent);
+}
+.alt-status.done { color: var(--accent2); border-color: var(--accent2); }
+.alt-status.todo { color: var(--white50); border-color: var(--white20); }
+.alt-project-desc {
+  font-size: 1rem;
+  color: var(--white80);
+  line-height: 1.65;
+}
+
+/* Corps : compétences à gauche, carrousel à droite */
+.alt-project-body {
+  display: grid;
+  grid-template-columns: minmax(260px, 1fr) 2fr;
+  gap: 1.5rem;
+  margin-top: 0.5rem;
+  align-items: stretch;
+}
+.alt-skills {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+.alt-skills-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+.alt-skill-card {
+  flex: 1;
+  background: var(--white05);
+  border: 1px solid var(--glass-border);
+  border-radius: 12px;
+  padding: 1rem;
+}
+.alt-skill-code {
+  font-family: 'Syne', sans-serif;
+  font-size: 1.5rem;
+  color: var(--white);
+  text-align: center;
+  margin-bottom: 0.3rem;
+}
+.alt-skill-name {
+  font-size: 0.9rem;
+  color: var(--accent);
+  text-align: center;
+  margin-bottom: 0.75rem;
+}
+.alt-skill-card ul {
+  color: var(--white80);
+  line-height: 1.7;
+  padding-left: 1.2rem;
+  font-size: 0.9rem;
+}
+
+/* Carrousel */
+.alt-carousel {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  background: var(--white05);
+  border: 1px solid var(--glass-border);
+}
+.alt-carousel-track {
+  display: flex;
+  transition: transform 0.4s ease;
+}
+.alt-slide {
+  flex: 0 0 100%;
+  margin: 0;
+  padding: 1rem 1rem 2.5rem;
+}
+.alt-slide img,
+.alt-shot-placeholder {
+  width: 100%;
+  height: 420px;
+  border-radius: 10px;
+}
+.alt-slide img {
+  object-fit: contain;
+  background: #ffffff;
+  border: 1px solid var(--glass-border);
+  display: block;
+}
+.alt-shot-placeholder,
+.alt-project-shot {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px dashed var(--white20);
+  border-radius: 10px;
+  font-size: 0.85rem;
+  color: var(--white50);
+}
+.alt-project-shot { aspect-ratio: 16 / 9; margin-bottom: 0.75rem; }
+.alt-slide figcaption {
+  margin-top: 0.75rem;
+  font-size: 0.92rem;
+  color: var(--white80);
+  line-height: 1.5;
+  text-align: center;
+}
+.alt-carousel-btn {
+  position: absolute;
+  top: calc(1rem + 210px);
+  transform: translateY(-50%);
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 1px solid var(--glass-border);
+  background: rgba(0, 0, 0, 0.55);
+  color: var(--white);
+  font-size: 1.6rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
+}
+.alt-carousel-btn:hover { background: rgba(79, 209, 197, 0.3); border-color: var(--accent); }
+.alt-carousel-btn.prev { left: 1.5rem; }
+.alt-carousel-btn.next { right: 1.5rem; }
+.alt-carousel-dots {
+  position: absolute;
+  bottom: 0.9rem;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: center;
+  gap: 0.4rem;
+}
+.alt-carousel-dots button {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: none;
+  padding: 0;
+  background: var(--white20);
+  cursor: pointer;
+  transition: background 0.2s, width 0.2s;
+}
+.alt-carousel-dots button.active { background: var(--accent); width: 22px; border-radius: 4px; }
+.alt-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: auto; }
+.alt-tags .skill-tag { padding: 0.3rem 0.75rem; font-size: 0.75rem; }
 
 /* ═══════════════════════════════════════
    PAGE RÉALISATIONS
@@ -1174,6 +1400,9 @@ main { position: relative; z-index: 10; }
   .news-slots { grid-template-columns: 1fr; }
   .news-bornage-view { grid-template-columns: 1fr; }
   .stage-gallery { grid-template-columns: 1fr; }
+  .alt-project-body { grid-template-columns: 1fr; }
+  .alt-slide img, .alt-shot-placeholder { height: 260px; }
+  .alt-carousel-btn { top: calc(1rem + 130px); }
   .tp-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 600px) {
