@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Site CyberNews | Clément Place – Portfolio</title>
+  <link rel="icon" type="image/svg+xml" href="../../images/favicon-cp.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../style/style.css">
+</head>
+<body>
+<div class="bg-layer"></div>
+<div class="bg-overlay"></div>
+<nav>
+  <a href="../../../index.html" class="nav-brand">CP<span>.</span></a>
+  <ul class="nav-links">
+    <li><a href="../../../index.html">Accueil</a></li>
+    <li><a href="../veille/veille.html">Veille</a></li>
+    <li><a href="../stages/stages.html">Stages / Alternances</a></li>
+    <li><a href="realisations.html" class="active">Réalisations Professionnelles</a></li>
+    <li><a href="../rectorat/rectorat.html">Rectorat</a></li>
+  </ul>
+</nav>
+<main>
+  <section class="section active" style="display:block;">
+    <div class="container">
+      <a href="realisations.html" class="tp-back">← Retour aux réalisations</a>
+
+      <article class="alt-project fade-in">
+        <div class="alt-project-head">
+          <h4>Site CyberNews</h4>
+          <span class="alt-status">Formation</span>
+        </div>
+        <div class="rc-blocs"><span class="rc-bloc">B1.3</span><span class="rc-bloc">B1.5</span></div>
+        <p class="alt-project-desc">Site dédié à la cybersécurité, avec deux articles publiés par mois. Réalisé en PHP avec une base MySQL sur WampServer.</p>
+        <p class="alt-project-desc">Ce projet m'a permis de combiner production de contenu, mise en page web et exploitation de données dynamiques, puis de déployer une solution fonctionnelle.</p>
+        <div class="alt-tags">
+          <span class="skill-tag">PHP</span>
+          <span class="skill-tag">MySQL</span>
+          <span class="skill-tag">WampServer</span>
+          <span class="skill-tag">HTML / CSS</span>
+        </div>
+
+        <div class="alt-project-body">
+          <div class="alt-skills">
+            <p class="alt-skills-label">Compétences débloquées</p>
+                <div class="alt-skill-card">
+                  <p class="alt-skill-code">B1.3</p>
+                  <p class="alt-skill-name">Développer la présence en ligne de l'organisation</p>
+                  <ul>
+                    <li>Participer à l'évolution d'un site Web exploitant les données de l'organisation</li>
+                  </ul>
+                </div>
+                <div class="alt-skill-card">
+                  <p class="alt-skill-code">B1.5</p>
+                  <p class="alt-skill-name">Mettre à disposition des utilisateurs un service informatique</p>
+                  <ul>
+                    <li>Déployer un service</li>
+                  </ul>
+                </div>
+          </div>
+
+          <div class="alt-carousel">
+            <div class="alt-carousel-track">
+                  <figure class="alt-slide">
+                    <img class="code-shot" src="../../images/Realisations/cybernews/code-liste-news.png" alt="Code : la liste des news est générée depuis la base, catégorie par catégorie (include/cpl_menu.php)." loading="lazy">
+                    <figcaption>Code : la liste des news est générée depuis la base, catégorie par catégorie (include/cpl_menu.php).</figcaption>
+                  </figure>
+                  <figure class="alt-slide">
+                    <img src="../../images/Realisations/cybernews/front-liste-news.png" alt="Rendu : le menu de gauche affiche les news de chaque catégorie, lues en base." loading="lazy">
+                    <figcaption>Rendu : le menu de gauche affiche les news de chaque catégorie, lues en base.</figcaption>
+                  </figure>
+                  <figure class="alt-slide">
+                    <img class="code-shot" src="../../images/Realisations/cybernews/code-detail-news.png" alt="Code : affichage d'une news à partir de son identifiant passé dans l'URL (CPL_News.php)." loading="lazy">
+                    <figcaption>Code : affichage d'une news à partir de son identifiant passé dans l'URL (CPL_News.php).</figcaption>
+                  </figure>
+                  <figure class="alt-slide">
+                    <img src="../../images/Realisations/cybernews/front-detail-news.png" alt="Rendu : la page de détail d'une news (titre, URL, auteur, date, résumé)." loading="lazy">
+                    <figcaption>Rendu : la page de détail d'une news (titre, URL, auteur, date, résumé).</figcaption>
+                  </figure>
+            </div>
+            <button class="alt-carousel-btn prev" type="button" aria-label="Image précédente">‹</button>
+            <button class="alt-carousel-btn next" type="button" aria-label="Image suivante">›</button>
+            <div class="alt-carousel-dots"></div>
+          </div>
+        </div>
+      </article>
+
+      <div class="card fade-in" style="margin-top:2rem;">
+        <h3>Résultat / Preuves</h3>
+        <p class="content-text" style="color: var(--white80); line-height: 1.7;">Ce TP me permet de valider des compétences des blocs B1.3 et B1.5, détaillées ci-dessus. Les captures montrent le code et son rendu.</p>
+      </div>
+    </div>
+  </section>
+</main>
+<script>
+  document.querySelectorAll('.alt-carousel').forEach(function (carousel) {
+    var track = carousel.querySelector('.alt-carousel-track');
+    var slides = carousel.querySelectorAll('.alt-slide');
+    var dots = carousel.querySelector('.alt-carousel-dots');
+    var index = 0;
+    slides.forEach(function (_, i) {
+      var dot = document.createElement('button');
+      dot.type = 'button';
+      dot.setAttribute('aria-label', 'Image ' + (i + 1));
+      dot.addEventListener('click', function () { show(i); });
+      dots.appendChild(dot);
+    });
+    function show(i) {
+      index = (i + slides.length) % slides.length;
+      track.style.transform = 'translateX(-' + index * 100 + '%)';
+      dots.querySelectorAll('button').forEach(function (d, j) { d.classList.toggle('active', j === index); });
+    }
+    carousel.querySelector('.prev').addEventListener('click', function () { show(index - 1); });
+    carousel.querySelector('.next').addEventListener('click', function () { show(index + 1); });
+    show(0);
+  });
+</script>
+<script src="../../scrolltop.js"></script>
+</body>
+</html>

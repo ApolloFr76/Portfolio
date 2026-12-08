@@ -1052,6 +1052,63 @@ main { position: relative; z-index: 10; }
 }
 .rc-btn:hover { background: var(--white20); }
 
+/* Étiquettes de blocs (B1.x) */
+.rc-blocs { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.9rem; }
+.rc-bloc {
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #10221f;
+}
+.alt-project .rc-blocs { margin-top: 0; }
+.alt-slide img.code-shot { background: #16151b; }
+img.rc-img { display: block; object-position: top left; border-bottom: 1px solid var(--glass-border); }
+
+/* Couverture des blocs */
+.rc-coverage-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 0.75rem;
+}
+.rc-coverage {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem;
+  margin-bottom: 2.5rem;
+}
+.rc-coverage-item {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.7rem 1rem;
+  border: 1px solid var(--glass-border);
+  border-radius: 12px;
+  background: var(--white05);
+  font-size: 0.85rem;
+  color: var(--white80);
+}
+.rc-coverage-item strong { font-family: 'Syne', sans-serif; color: var(--white); }
+.rc-coverage-item span {
+  margin-left: auto;
+  white-space: nowrap;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.tp-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--accent);
+  text-decoration: none;
+  margin-bottom: 2rem;
+}
+
 /* MODAL RÉALISATION */
 .modal-overlay {
   display: none;
@@ -1394,6 +1451,7 @@ main { position: relative; z-index: 10; }
   .profile-grid { grid-template-columns: 1fr; }
   .tools-grid { grid-template-columns: repeat(2, 1fr); }
   .realisations-grid { grid-template-columns: 1fr 1fr; }
+  .rc-coverage { grid-template-columns: 1fr 1fr; }
   .stages-grid { grid-template-columns: 1fr; }
   .docs-grid { grid-template-columns: 1fr; }
   .veille-intro { grid-template-columns: 1fr; }
@@ -1410,6 +1468,7 @@ main { position: relative; z-index: 10; }
   .nav-links { display: none; }
   .section { padding: 80px 1rem 3rem; }
   .realisations-grid { grid-template-columns: 1fr; }
+  .rc-coverage { grid-template-columns: 1fr; }
   .card {
     padding: 2rem 1.5rem;
     min-height: auto;

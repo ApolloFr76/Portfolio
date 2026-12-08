@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TP Symfony | Clément Place – Portfolio</title>
+  <link rel="icon" type="image/svg+xml" href="../../images/favicon-cp.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../style/style.css">
+</head>
+<body>
+<div class="bg-layer"></div>
+<div class="bg-overlay"></div>
+<nav>
+  <a href="../../../index.html" class="nav-brand">CP<span>.</span></a>
+  <ul class="nav-links">
+    <li><a href="../../../index.html">Accueil</a></li>
+    <li><a href="../veille/veille.html">Veille</a></li>
+    <li><a href="../stages/stages.html">Stages / Alternances</a></li>
+    <li><a href="realisations.html" class="active">Réalisations Professionnelles</a></li>
+    <li><a href="../rectorat/rectorat.html">Rectorat</a></li>
+  </ul>
+</nav>
+<main>
+  <section class="section active" style="display:block;">
+    <div class="container">
+      <a href="realisations.html" class="tp-back">← Retour aux réalisations</a>
+
+      <article class="alt-project fade-in">
+        <div class="alt-project-head">
+          <h4>TP Symfony</h4>
+          <span class="alt-status">Formation</span>
+        </div>
+        <div class="rc-blocs"><span class="rc-bloc">B1.3</span><span class="rc-bloc">B1.6</span></div>
+        <p class="alt-project-desc">Série de TP progressifs sur le framework Symfony : création de contrôleurs, d'entités Doctrine, de formulaires et de templates Twig, reliés à une base de données.</p>
+        <p class="alt-project-desc">Pour chaque étape, j'ai rédigé des fiches (glossaire, composants, Twig) qui me servent de support d'apprentissage.</p>
+        <div class="alt-tags">
+          <span class="skill-tag">Symfony</span>
+          <span class="skill-tag">PHP</span>
+          <span class="skill-tag">Doctrine</span>
+          <span class="skill-tag">Twig</span>
+        </div>
+
+        <div class="alt-project-body">
+          <div class="alt-skills">
+            <p class="alt-skills-label">Compétences débloquées</p>
+                <div class="alt-skill-card">
+                  <p class="alt-skill-code">B1.3</p>
+                  <p class="alt-skill-name">Développer la présence en ligne de l'organisation</p>
+                  <ul>
+                    <li>Participer à l'évolution d'un site Web exploitant les données de l'organisation</li>
+                  </ul>
+                </div>
+                <div class="alt-skill-card">
+                  <p class="alt-skill-code">B1.6</p>
+                  <p class="alt-skill-name">Organiser son développement professionnel</p>
+                  <ul>
+                    <li>Mettre en place son environnement d'apprentissage personnel</li>
+                  </ul>
+                </div>
+          </div>
+
+          <div class="alt-carousel">
+            <div class="alt-carousel-track">
+                  <figure class="alt-slide">
+                    <img class="code-shot" src="../../images/Realisations/symfony/code-bonjour-controleur.png" alt="Code : une route avec paramètre (/bonjour/{parametre}) qui transmet un titre et une liste d'utilisateurs au template." loading="lazy">
+                    <figcaption>Code : une route avec paramètre (/bonjour/{parametre}) qui transmet un titre et une liste d'utilisateurs au template.</figcaption>
+                  </figure>
+                  <figure class="alt-slide">
+                    <img class="code-shot" src="../../images/Realisations/symfony/code-bonjour-template.png" alt="Code : le template Twig affiche le titre en majuscules et parcourt la liste avec une boucle for." loading="lazy">
+                    <figcaption>Code : le template Twig affiche le titre en majuscules et parcourt la liste avec une boucle for.</figcaption>
+                  </figure>
+                  <figure class="alt-slide">
+                    <img src="../../images/Realisations/symfony/front-bonjour.png" alt="Rendu : la page /bonjour/Clement." loading="lazy">
+                    <figcaption>Rendu : la page /bonjour/Clement.</figcaption>
+                  </figure>
+                  <figure class="alt-slide">
+                    <img class="code-shot" src="../../images/Realisations/symfony/code-bienvenue.png" alt="Code : liens générés avec path() à partir du nom de la route bienvenueAvecNom." loading="lazy">
+                    <figcaption>Code : liens générés avec path() à partir du nom de la route bienvenueAvecNom.</figcaption>
+                  </figure>
+                  <figure class="alt-slide">
+                    <img src="../../images/Realisations/symfony/front-bienvenue.png" alt="Rendu : la page /bienvenue et ses liens." loading="lazy">
+                    <figcaption>Rendu : la page /bienvenue et ses liens.</figcaption>
+                  </figure>
+                  <figure class="alt-slide">
+                    <img class="code-shot" src="../../images/Realisations/symfony/code-formulaire-utilisateur.png" alt="Code : définition du formulaire utilisateur (nom, email, date)." loading="lazy">
+                    <figcaption>Code : définition du formulaire utilisateur (nom, email, date).</figcaption>
+                  </figure>
+                  <figure class="alt-slide">
+                    <img class="code-shot" src="../../images/Realisations/symfony/code-controleur-utilisateur.png" alt="Code : le contrôleur affiche le formulaire et enregistre l'utilisateur en base avec Doctrine." loading="lazy">
+                    <figcaption>Code : le contrôleur affiche le formulaire et enregistre l'utilisateur en base avec Doctrine.</figcaption>
+                  </figure>
+                  <figure class="alt-slide">
+                    <img src="../../images/Realisations/symfony/front-formulaire-utilisateur.png" alt="Rendu : le formulaire de gestion des utilisateurs." loading="lazy">
+                    <figcaption>Rendu : le formulaire de gestion des utilisateurs.</figcaption>
+                  </figure>
+            </div>
+            <button class="alt-carousel-btn prev" type="button" aria-label="Image précédente">‹</button>
+            <button class="alt-carousel-btn next" type="button" aria-label="Image suivante">›</button>
+            <div class="alt-carousel-dots"></div>
+          </div>
+        </div>
+      </article>
+
+      <div class="card fade-in" style="margin-top:2rem;">
+        <h3>Résultat / Preuves</h3>
+        <p class="content-text" style="color: var(--white80); line-height: 1.7;">Ce TP me permet de valider des compétences des blocs B1.3 et B1.6, détaillées ci-dessus. Les captures montrent le code et son rendu.</p>
+      </div>
+    </div>
+  </section>
+</main>
+<script>
+  document.querySelectorAll('.alt-carousel').forEach(function (carousel) {
+    var track = carousel.querySelector('.alt-carousel-track');
+    var slides = carousel.querySelectorAll('.alt-slide');
+    var dots = carousel.querySelector('.alt-carousel-dots');
+    var index = 0;
+    slides.forEach(function (_, i) {
+      var dot = document.createElement('button');
+      dot.type = 'button';
+      dot.setAttribute('aria-label', 'Image ' + (i + 1));
+      dot.addEventListener('click', function () { show(i); });
+      dots.appendChild(dot);
+    });
+    function show(i) {
+      index = (i + slides.length) % slides.length;
+      track.style.transform = 'translateX(-' + index * 100 + '%)';
+      dots.querySelectorAll('button').forEach(function (d, j) { d.classList.toggle('active', j === index); });
+    }
+    carousel.querySelector('.prev').addEventListener('click', function () { show(index - 1); });
+    carousel.querySelector('.next').addEventListener('click', function () { show(index + 1); });
+    show(0);
+  });
+</script>
+<script src="../../scrolltop.js"></script>
+</body>
+</html>
