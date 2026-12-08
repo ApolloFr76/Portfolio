@@ -113,9 +113,15 @@
       <!-- Projets -->
       <div class="card fade-in" style="margin-bottom: 2.5rem;">
         <h3>Projets en Cours</h3>
+        <div class="alt-tabs" role="tablist" aria-label="Projets de l'alternance">
+          <button type="button" class="alt-tab active" role="tab" aria-selected="true" aria-controls="projet-1" id="tab-projet-1">Projet 1 – R.IN.A</button>
+          <button type="button" class="alt-tab" role="tab" aria-selected="false" aria-controls="projet-2" id="tab-projet-2">Projet 2 – Agents IA n8n</button>
+          <button type="button" class="alt-tab" role="tab" aria-selected="false" aria-controls="projet-3" id="tab-projet-3">Projet 3 – Base de connaissances IA</button>
+          <button type="button" class="alt-tab" role="tab" aria-selected="false" aria-controls="projet-4" id="tab-projet-4">Projet 4 – Module Drive</button>
+        </div>
         <div class="alt-projects">
           <!-- Projet 1 : R.IN.A -->
-          <article class="alt-project">
+          <article class="alt-project active" id="projet-1" role="tabpanel" aria-labelledby="tab-projet-1">
             <div class="alt-project-head">
               <h4>R.IN.A – Refonte d'une fonctionnalité d'Inauto</h4>
               <span class="alt-status">En cours</span>
@@ -162,20 +168,20 @@
                   </figure>
                   -->
                   <figure class="alt-slide">
-                    <div class="alt-shot-placeholder">📷 Image 1</div>
-                    <figcaption>Petite description de l'image 1.</figcaption>
+                    <img src="../../images/Alternance/cpl_alternance_rina_connexion.png" alt="Page de connexion de R.IN.A" loading="lazy">
+                    <figcaption>Page de connexion de la nouvelle version de R.IN.A, reconstruite en Vue.js.</figcaption>
                   </figure>
                   <figure class="alt-slide">
-                    <div class="alt-shot-placeholder">📷 Image 2</div>
-                    <figcaption>Petite description de l'image 2.</figcaption>
+                    <img src="../../images/Alternance/cpl_alternance_rina_tableau_de_bord.png" alt="Tableau de bord de R.IN.A" loading="lazy">
+                    <figcaption>Tableau de bord : connexions, cache, transactions, taille de la base, place disque, requêtes les plus longues et alertes.</figcaption>
                   </figure>
                   <figure class="alt-slide">
-                    <div class="alt-shot-placeholder">📷 Image 3</div>
-                    <figcaption>Petite description de l'image 3.</figcaption>
+                    <img src="../../images/Alternance/cpl_alternance_rina_liste_schemas.png" alt="Liste des schémas de la base dans R.IN.A" loading="lazy">
+                    <figcaption>Liste des schémas de la base de données, avec une recherche et l'accès au détail de chaque schéma.</figcaption>
                   </figure>
                   <figure class="alt-slide">
-                    <div class="alt-shot-placeholder">📷 Image 4</div>
-                    <figcaption>Petite description de l'image 4.</figcaption>
+                    <img src="../../images/Alternance/cpl_alternance_rina_liste_tables.png" alt="Liste des tables d'un schéma dans R.IN.A" loading="lazy">
+                    <figcaption>Fenêtre « Tables » : les tables de chaque schéma avec leur nombre de lignes.</figcaption>
                   </figure>
                 </div>
                 <button class="alt-carousel-btn prev" type="button" aria-label="Image précédente">‹</button>
@@ -185,16 +191,20 @@
             </div>
           </article>
 
-          <!-- Projet 2 -->
-          <article class="alt-project">
+          <!-- Projet 2 : Agents IA n8n + Ollama -->
+          <article class="alt-project" id="projet-2" role="tabpanel" aria-labelledby="tab-projet-2" hidden>
             <div class="alt-project-head">
-              <h4>Projet 2</h4>
+              <h4>Agents IA avec n8n et Ollama</h4>
               <span class="alt-status">En cours</span>
             </div>
-            <p class="alt-project-desc">Description du projet : objectif, contexte, rôle tenu et résultats obtenus.</p>
+            <p class="alt-project-desc">Dans le cadre des travaux de GRIFC sur l'intelligence artificielle, je construis des workflows d'automatisation avec n8n, reliés à un modèle de langage exécuté en local avec Ollama. n8n tourne dans Docker et accède à Ollama sur la machine hôte (<code>host.docker.internal:11434</code>), sans passer par une API payante.</p>
+            <p class="alt-project-desc">J'ai d'abord mis en place une chaîne LLM simple qui répond aux messages d'un chat, puis un agent IA doté d'une mémoire de conversation et d'un outil de recherche Wikipédia. Un autre workflow, lancé manuellement, envoie une requête HTTP pour générer automatiquement de la documentation.</p>
             <div class="alt-tags">
-              <span class="skill-tag">Techno</span>
-              <span class="skill-tag">Outil</span>
+              <span class="skill-tag">n8n</span>
+              <span class="skill-tag">Ollama</span>
+              <span class="skill-tag">Docker</span>
+              <span class="skill-tag">LLM local</span>
+              <span class="skill-tag">Agents IA</span>
             </div>
 
             <div class="alt-project-body">
@@ -202,17 +212,19 @@
               <div class="alt-skills">
                 <p class="alt-skills-label">Compétences débloquées</p>
                 <div class="alt-skill-card">
-                  <p class="alt-skill-code">B1.1</p>
-                  <p class="alt-skill-name">Gérer le patrimoine informatique</p>
+                  <p class="alt-skill-code">B1.5</p>
+                  <p class="alt-skill-name">Mettre à disposition des utilisateurs un service informatique</p>
                   <ul>
-                    <li>Compétence travaillée sur ce projet</li>
+                    <li>Déployer un service</li>
+                    <li>Réaliser les tests d'intégration et d'acceptation d'un service</li>
                   </ul>
                 </div>
                 <div class="alt-skill-card">
-                  <p class="alt-skill-code">B1.4</p>
-                  <p class="alt-skill-name">Travailler en mode projet</p>
+                  <p class="alt-skill-code">B1.6</p>
+                  <p class="alt-skill-name">Organiser son développement professionnel</p>
                   <ul>
-                    <li>Compétence travaillée sur ce projet</li>
+                    <li>Mettre en place son environnement d'apprentissage personnel</li>
+                    <li>Mettre en œuvre des outils et stratégies de veille informationnelle</li>
                   </ul>
                 </div>
               </div>
@@ -220,27 +232,129 @@
               <!-- Carrousel d'images (colonne droite) -->
               <div class="alt-carousel">
                 <div class="alt-carousel-track">
-                  <!-- Image à dupliquer :
                   <figure class="alt-slide">
-                    <img src="../../images/Alternance/nom_image.png" alt="Description" loading="lazy">
-                    <figcaption>Petite description de l'image.</figcaption>
-                  </figure>
-                  -->
-                  <figure class="alt-slide">
-                    <div class="alt-shot-placeholder">📷 Image 1</div>
-                    <figcaption>Petite description de l'image 1.</figcaption>
+                    <img src="../../images/Alternance/cpl_alternance_n8n_llm_chain_config.png" alt="Workflow n8n : chaîne LLM avec modèle Ollama à configurer" loading="lazy">
+                    <figcaption>Premier workflow : un message de chat déclenche une « Basic LLM Chain » branchée sur un modèle Ollama encore à configurer.</figcaption>
                   </figure>
                   <figure class="alt-slide">
-                    <div class="alt-shot-placeholder">📷 Image 2</div>
-                    <figcaption>Petite description de l'image 2.</figcaption>
+                    <img src="../../images/Alternance/cpl_alternance_n8n_ollama_parametres.png" alt="Paramètres du nœud Ollama Chat Model dans n8n" loading="lazy">
+                    <figcaption>Paramètres du nœud Ollama : il faut d'abord créer l'identifiant de connexion pour pouvoir choisir le modèle.</figcaption>
                   </figure>
                   <figure class="alt-slide">
-                    <div class="alt-shot-placeholder">📷 Image 3</div>
-                    <figcaption>Petite description de l'image 3.</figcaption>
+                    <img src="../../images/Alternance/cpl_alternance_n8n_ollama_credential.png" alt="Configuration de la connexion à Ollama dans n8n" loading="lazy">
+                    <figcaption>Connexion à Ollama : n8n, dans Docker, joint le serveur Ollama de la machine hôte via host.docker.internal:11434.</figcaption>
                   </figure>
                   <figure class="alt-slide">
-                    <div class="alt-shot-placeholder">📷 Image 4</div>
-                    <figcaption>Petite description de l'image 4.</figcaption>
+                    <img src="../../images/Alternance/cpl_alternance_n8n_llm_chain_execution.png" alt="Exécution réussie de la chaîne LLM dans n8n" loading="lazy">
+                    <figcaption>Le workflow s'exécute : le message du chat est transmis à la chaîne LLM et au modèle local.</figcaption>
+                  </figure>
+                  <figure class="alt-slide">
+                    <img src="../../images/Alternance/cpl_alternance_n8n_agent_ia_wikipedia.png" alt="Agent IA n8n avec mémoire et outil Wikipédia" loading="lazy">
+                    <figcaption>Agent IA : le modèle Ollama est complété par une mémoire de conversation et un outil de recherche Wikipédia.</figcaption>
+                  </figure>
+                  <figure class="alt-slide">
+                    <img src="../../images/Alternance/cpl_alternance_n8n_generation_doc.png" alt="Workflow n8n de génération de documentation" loading="lazy">
+                    <figcaption>Workflow « Générer la doc » : un lancement manuel envoie une requête HTTP POST pour produire la documentation.</figcaption>
+                  </figure>
+                </div>
+                <button class="alt-carousel-btn prev" type="button" aria-label="Image précédente">‹</button>
+                <button class="alt-carousel-btn next" type="button" aria-label="Image suivante">›</button>
+                <div class="alt-carousel-dots"></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Projet 3 : Base de connaissances IA (RAG) -->
+          <article class="alt-project" id="projet-3" role="tabpanel" aria-labelledby="tab-projet-3" hidden>
+            <div class="alt-project-head">
+              <h4>Base de connaissances IA (RAG)</h4>
+              <span class="alt-status">En cours</span>
+            </div>
+            <p class="alt-project-desc">Mise en place d'une plateforme RAG (Retrieval-Augmented Generation) : une base de connaissances alimentée par des documents, que l'on peut interroger en langage naturel. Le modèle s'appuie sur les documents indexés pour répondre, au lieu de se fier uniquement à ce qu'il a appris.</p>
+            <p class="alt-project-desc">Ma mission : installer et configurer la plateforme, choisir les fournisseurs de modèles et définir les modèles par défaut (chat, embedding pour l'indexation des documents, rerank pour classer les résultats).</p>
+            <div class="alt-tags">
+              <span class="skill-tag">RAG</span>
+              <span class="skill-tag">LLM</span>
+              <span class="skill-tag">Embedding</span>
+              <span class="skill-tag">Base de connaissances</span>
+            </div>
+
+            <div class="alt-project-body">
+              <!-- Compétences débloquées (colonne gauche) -->
+              <div class="alt-skills">
+                <p class="alt-skills-label">Compétences débloquées</p>
+                <div class="alt-skill-card">
+                  <p class="alt-skill-code">B1.5</p>
+                  <p class="alt-skill-name">Mettre à disposition des utilisateurs un service informatique</p>
+                  <ul>
+                    <li>Déployer un service</li>
+                  </ul>
+                </div>
+                <div class="alt-skill-card">
+                  <p class="alt-skill-code">B1.6</p>
+                  <p class="alt-skill-name">Organiser son développement professionnel</p>
+                  <ul>
+                    <li>Mettre en place son environnement d'apprentissage personnel</li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- Carrousel d'images (colonne droite) -->
+              <div class="alt-carousel">
+                <div class="alt-carousel-track">
+                  <figure class="alt-slide">
+                    <img src="../../images/Alternance/cpl_alternance_ragflow_modeles.png" alt="Configuration des modèles par défaut de la plateforme RAG" loading="lazy">
+                    <figcaption>Choix des fournisseurs de modèles et définition des modèles par défaut : chat, embedding, rerank, synthèse vocale…</figcaption>
+                  </figure>
+                </div>
+                <button class="alt-carousel-btn prev" type="button" aria-label="Image précédente">‹</button>
+                <button class="alt-carousel-btn next" type="button" aria-label="Image suivante">›</button>
+                <div class="alt-carousel-dots"></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Projet 4 : Module Drive (ticket 23207) -->
+          <article class="alt-project" id="projet-4" role="tabpanel" aria-labelledby="tab-projet-4" hidden>
+            <div class="alt-project-head">
+              <h4>Module de suivi des commandes Drive (ticket 23207)</h4>
+              <span class="alt-status">En cours</span>
+            </div>
+            <p class="alt-project-desc">Demande d'évolution d'un client d'Inauto : suivre les commandes passées en Drive. J'ai créé un nouveau module dans Vente › Édition (<code>ctr.ven_infodrive.php</code>) qui liste, sur une période donnée, chaque commande Drive avec son dernier statut, le client, le magasin, la société, le magasinier et le chiffre d'affaires HT et TTC.</p>
+            <p class="alt-project-desc">Le cœur du module est une requête SQL PostgreSQL : elle filtre les statuts de paiement sur la période, garde le dernier statut de chaque document, retrouve le document transformé (bon ou facture) puis calcule le nombre de Drive par client. Le libellé des statuts a aussi été modifié.</p>
+            <div class="alt-tags">
+              <span class="skill-tag">PHP</span>
+              <span class="skill-tag">SQL</span>
+              <span class="skill-tag">PostgreSQL</span>
+              <span class="skill-tag">Inauto</span>
+            </div>
+
+            <div class="alt-project-body">
+              <!-- Compétences débloquées (colonne gauche) -->
+              <div class="alt-skills">
+                <p class="alt-skills-label">Compétences débloquées</p>
+                <div class="alt-skill-card">
+                  <p class="alt-skill-code">B1.2</p>
+                  <p class="alt-skill-name">Répondre aux incidents et aux demandes d'assistance et d'évolution</p>
+                  <ul>
+                    <li>Traiter des demandes concernant les applications</li>
+                  </ul>
+                </div>
+                <div class="alt-skill-card">
+                  <p class="alt-skill-code">B1.5</p>
+                  <p class="alt-skill-name">Mettre à disposition des utilisateurs un service informatique</p>
+                  <ul>
+                    <li>Réaliser les tests d'intégration et d'acceptation d'un service</li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- Carrousel d'images (colonne droite) — captures à venir -->
+              <div class="alt-carousel">
+                <div class="alt-carousel-track">
+                  <figure class="alt-slide">
+                    <div class="alt-shot-placeholder">📷 Capture à venir</div>
+                    <figcaption>Captures du module à ajouter.</figcaption>
                   </figure>
                 </div>
                 <button class="alt-carousel-btn prev" type="button" aria-label="Image précédente">‹</button>
@@ -264,11 +378,28 @@
 </main>
 
 <script>
+  document.querySelectorAll('.alt-tab').forEach(function (tab) {
+    tab.addEventListener('click', function () {
+      document.querySelectorAll('.alt-tab').forEach(function (t) {
+        var on = t === tab;
+        t.classList.toggle('active', on);
+        t.setAttribute('aria-selected', on ? 'true' : 'false');
+        document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+      });
+    });
+  });
+
   document.querySelectorAll('.alt-carousel').forEach(function (carousel) {
     var track = carousel.querySelector('.alt-carousel-track');
     var slides = carousel.querySelectorAll('.alt-slide');
     var dots = carousel.querySelector('.alt-carousel-dots');
     var index = 0;
+
+    if (slides.length < 2) {
+      carousel.querySelectorAll('.alt-carousel-btn').forEach(function (b) { b.hidden = true; });
+      dots.hidden = true;
+      return;
+    }
 
     slides.forEach(function (_, i) {
       var dot = document.createElement('button');

@@ -792,6 +792,29 @@ main { position: relative; z-index: 10; }
   gap: 2rem;
   margin-top: 1.5rem;
 }
+.alt-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 1.25rem;
+}
+.alt-tab {
+  padding: 0.65rem 1.25rem;
+  min-height: 44px;
+  border-radius: 999px;
+  border: 1px solid var(--glass-border);
+  background: var(--glass);
+  color: var(--white80);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.alt-tab:hover { border-color: var(--accent); color: var(--white); }
+.alt-tab.active { background: var(--accent); border-color: var(--accent); color: #000; }
+.alt-tab:focus-visible { outline: 2px solid var(--accent2); outline-offset: 2px; }
+.alt-project[hidden] { display: none; }
 .alt-project {
   background: var(--white05);
   border: 1px solid var(--glass-border);
