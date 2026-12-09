@@ -30,18 +30,19 @@
         <p class="section-subtitle fade-in">Les TP et projets réalisés pendant le BTS SIO SLAM, avec les compétences qu'ils valident.</p>
       </div>
 
-      <p class="rc-coverage-label">Couverture des blocs</p>
+      <p class="rc-coverage-label">Couverture des blocs <span class="rc-coverage-hint">· cliquez sur un bloc pour filtrer</span></p>
       <div class="rc-coverage fade-in">
-        <div class="rc-coverage-item" title="TP GLPI, BDPP – Application de suivi de stage, BDPP – Application de voyage (MAUI), TP TrueNAS – Sauvegarde et RAID"><strong>B1.1</strong> Gérer le patrimoine informatique<span>4 TP</span></div>
-        <div class="rc-coverage-item" title="TP GLPI, BDPP – Application de suivi de stage, BDPP – Application de voyage (MAUI)"><strong>B1.2</strong> Répondre aux incidents et aux demandes d'assistance et d'évolution<span>3 TP</span></div>
-        <div class="rc-coverage-item" title="TP Injection SQL &amp; requêtes préparées, Site CyberNews, TP Symfony"><strong>B1.3</strong> Développer la présence en ligne de l'organisation<span>3 TP</span></div>
-        <div class="rc-coverage-item" title="BDPP – Application de suivi de stage, BDPP – Application de voyage (MAUI)"><strong>B1.4</strong> Travailler en mode projet<span>2 TP</span></div>
-        <div class="rc-coverage-item" title="BDPP – Application de suivi de stage, TP Injection SQL &amp; requêtes préparées, Site CyberNews"><strong>B1.5</strong> Mettre à disposition des utilisateurs un service informatique<span>3 TP</span></div>
-        <div class="rc-coverage-item" title="TP Symfony, LinkedIn, Portfolio"><strong>B1.6</strong> Organiser son développement professionnel<span>3 TP</span></div>
+        <button type="button" class="rc-coverage-item" data-bloc="B1.1" aria-pressed="false" title="Afficher uniquement les TP du bloc B1.1"><strong>B1.1</strong> Gérer le patrimoine informatique<span>4 TP</span></button>
+        <button type="button" class="rc-coverage-item" data-bloc="B1.2" aria-pressed="false" title="Afficher uniquement les TP du bloc B1.2"><strong>B1.2</strong> Répondre aux incidents et aux demandes d'assistance et d'évolution<span>3 TP</span></button>
+        <button type="button" class="rc-coverage-item" data-bloc="B1.3" aria-pressed="false" title="Afficher uniquement les TP du bloc B1.3"><strong>B1.3</strong> Développer la présence en ligne de l'organisation<span>3 TP</span></button>
+        <button type="button" class="rc-coverage-item" data-bloc="B1.4" aria-pressed="false" title="Afficher uniquement les TP du bloc B1.4"><strong>B1.4</strong> Travailler en mode projet<span>2 TP</span></button>
+        <button type="button" class="rc-coverage-item" data-bloc="B1.5" aria-pressed="false" title="Afficher uniquement les TP du bloc B1.5"><strong>B1.5</strong> Mettre à disposition des utilisateurs un service informatique<span>3 TP</span></button>
+        <button type="button" class="rc-coverage-item" data-bloc="B1.6" aria-pressed="false" title="Afficher uniquement les TP du bloc B1.6"><strong>B1.6</strong> Organiser son développement professionnel<span>3 TP</span></button>
       </div>
+      <p class="rc-filter-status" id="rc-filter-status" hidden><span></span> <button type="button" class="rc-filter-reset">Tout afficher</button></p>
 
       <div class="realisations-grid" id="realisations-grid">
-        <a href="tp-glpi.html" class="realisation-card fade-in">
+        <a href="tp-glpi.html" class="realisation-card fade-in" data-blocs="B1.1 B1.2">
           <img class="rc-img" src="../../images/Realisations/glpi/front-creation-ticket.png" alt="TP GLPI">
           <div class="rc-body">
             <div class="rc-meta"><span class="rc-stage-badge">Environnement de test</span></div>
@@ -50,7 +51,7 @@
             <div class="rc-blocs"><span class="rc-bloc">B1.1</span><span class="rc-bloc">B1.2</span></div>
           </div>
         </a>
-        <a href="tp-bdpp-suivi-stage.html" class="realisation-card fade-in">
+        <a href="tp-bdpp-suivi-stage.html" class="realisation-card fade-in" data-blocs="B1.1 B1.2 B1.4 B1.5">
           <img class="rc-img" src="../../images/Realisations/bdpp-suivi-stage/front-liste-etudiants.png" alt="BDPP – Application de suivi de stage">
           <div class="rc-body">
             <div class="rc-meta"><span class="rc-stage-badge">Projet en équipe</span></div>
@@ -59,7 +60,7 @@
             <div class="rc-blocs"><span class="rc-bloc">B1.1</span><span class="rc-bloc">B1.2</span><span class="rc-bloc">B1.4</span><span class="rc-bloc">B1.5</span></div>
           </div>
         </a>
-        <a href="tp-bdpp-appli-voyage.html" class="realisation-card fade-in">
+        <a href="tp-bdpp-appli-voyage.html" class="realisation-card fade-in" data-blocs="B1.1 B1.2 B1.4">
           <img class="rc-img" src="../../images/Realisations/bdpp-appli-voyage/front-connexion.png" alt="BDPP – Application de voyage (MAUI)">
           <div class="rc-body">
             <div class="rc-meta"><span class="rc-stage-badge">Projet en équipe</span></div>
@@ -68,7 +69,7 @@
             <div class="rc-blocs"><span class="rc-bloc">B1.1</span><span class="rc-bloc">B1.2</span><span class="rc-bloc">B1.4</span></div>
           </div>
         </a>
-        <a href="tp-truenas-sauvegarde.html" class="realisation-card fade-in">
+        <a href="tp-truenas-sauvegarde.html" class="realisation-card fade-in" data-blocs="B1.1">
           <img class="rc-img" src="../../images/Realisations/truenas-sauvegarde/vm-truenas.png" alt="TP TrueNAS – Sauvegarde et RAID">
           <div class="rc-body">
             <div class="rc-meta"><span class="rc-stage-badge">Formation</span></div>
@@ -77,7 +78,7 @@
             <div class="rc-blocs"><span class="rc-bloc">B1.1</span></div>
           </div>
         </a>
-        <a href="tp-injection-sql.html" class="realisation-card fade-in">
+        <a href="tp-injection-sql.html" class="realisation-card fade-in" data-blocs="B1.3 B1.5">
           <img class="rc-img" src="../../images/Realisations/injection-sql/front-injection-non-preparee.png" alt="TP Injection SQL &amp; requêtes préparées">
           <div class="rc-body">
             <div class="rc-meta"><span class="rc-stage-badge">Formation</span></div>
@@ -86,7 +87,7 @@
             <div class="rc-blocs"><span class="rc-bloc">B1.3</span><span class="rc-bloc">B1.5</span></div>
           </div>
         </a>
-        <a href="tp-cybernews.html" class="realisation-card fade-in">
+        <a href="tp-cybernews.html" class="realisation-card fade-in" data-blocs="B1.3 B1.5">
           <img class="rc-img" src="../../images/Realisations/cybernews/front-liste-news.png" alt="Site CyberNews">
           <div class="rc-body">
             <div class="rc-meta"><span class="rc-stage-badge">Formation</span></div>
@@ -95,7 +96,7 @@
             <div class="rc-blocs"><span class="rc-bloc">B1.3</span><span class="rc-bloc">B1.5</span></div>
           </div>
         </a>
-        <a href="tp-symfony.html" class="realisation-card fade-in">
+        <a href="tp-symfony.html" class="realisation-card fade-in" data-blocs="B1.3 B1.6">
           <img class="rc-img" src="../../images/Realisations/symfony/front-bonjour.png" alt="TP Symfony">
           <div class="rc-body">
             <div class="rc-meta"><span class="rc-stage-badge">Formation</span></div>
@@ -104,7 +105,7 @@
             <div class="rc-blocs"><span class="rc-bloc">B1.3</span><span class="rc-bloc">B1.6</span></div>
           </div>
         </a>
-        <a href="tp-linkedin.html" class="realisation-card fade-in">
+        <a href="tp-linkedin.html" class="realisation-card fade-in" data-blocs="B1.6">
           <img class="rc-img" src="../../images/Realisations/linkedin/profil.png" alt="LinkedIn">
           <div class="rc-body">
             <div class="rc-meta"><span class="rc-stage-badge">Personnel</span></div>
@@ -113,7 +114,7 @@
             <div class="rc-blocs"><span class="rc-bloc">B1.6</span></div>
           </div>
         </a>
-        <a href="tp-portfolio.html" class="realisation-card fade-in">
+        <a href="tp-portfolio.html" class="realisation-card fade-in" data-blocs="B1.6">
           <img class="rc-img" src="../../images/Realisations/portfolio/front-accueil.png" alt="Portfolio">
           <div class="rc-body">
             <div class="rc-meta"><span class="rc-stage-badge">Personnel</span></div>
@@ -126,6 +127,34 @@
     </div>
   </section>
 </main>
+<script>
+  (function () {
+    var buttons = document.querySelectorAll('.rc-coverage-item[data-bloc]');
+    var cards = document.querySelectorAll('.realisation-card[data-blocs]');
+    var status = document.getElementById('rc-filter-status');
+    var active = null;
+    function apply(bloc) {
+      active = bloc;
+      var count = 0;
+      cards.forEach(function (card) {
+        var show = !bloc || card.dataset.blocs.split(' ').indexOf(bloc) !== -1;
+        card.hidden = !show;
+        if (show) count++;
+      });
+      buttons.forEach(function (btn) {
+        var on = btn.dataset.bloc === bloc;
+        btn.classList.toggle('is-active', on);
+        btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+      status.hidden = !bloc;
+      if (bloc) status.querySelector('span').textContent = 'Bloc ' + bloc + ' : ' + count + ' TP affiché' + (count > 1 ? 's' : '') + '.';
+    }
+    buttons.forEach(function (btn) {
+      btn.addEventListener('click', function () { apply(active === btn.dataset.bloc ? null : btn.dataset.bloc); });
+    });
+    status.querySelector('.rc-filter-reset').addEventListener('click', function () { apply(null); });
+  })();
+</script>
 <script src="../../scrolltop.js"></script>
 </body>
 </html>
