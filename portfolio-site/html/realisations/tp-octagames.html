@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OctaGames – Plateforme de jeux multijoueurs | Clément Place – Portfolio</title>
+  <link rel="icon" type="image/svg+xml" href="../../images/favicon-cp.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../style/style.css">
+</head>
+<body>
+<div class="bg-layer"></div>
+<div class="bg-overlay"></div>
+<nav>
+  <a href="../../../index.html" class="nav-brand">CP<span>.</span></a>
+  <ul class="nav-links">
+    <li><a href="../../../index.html">Accueil</a></li>
+    <li><a href="../veille/veille.html">Veille</a></li>
+    <li><a href="../stages/stages.html">Stages / Alternances</a></li>
+    <li><a href="realisations.html" class="active">Réalisations Professionnelles</a></li>
+    <li><a href="../rectorat/rectorat.html">Rectorat</a></li>
+  </ul>
+</nav>
+<main>
+  <section class="section active" style="display:block;">
+    <div class="container">
+      <a href="realisations.html" class="tp-back">← Retour aux réalisations</a>
+
+      <article class="alt-project fade-in">
+        <div class="alt-project-head">
+          <h4>OctaGames – Plateforme de jeux multijoueurs</h4>
+          <span class="alt-status">Projet en équipe</span>
+        </div>
+        <div class="rc-blocs"><span class="rc-bloc">B1.5</span></div>
+        <p class="alt-project-desc">Plateforme de jeux multijoueurs en ligne, développée à deux : Démineur, Snake, Bomb Party, TypeRacer, Minigolf, Pictionary, Uno, Morpion, Quoridor et Soccer Ball, avec salles, tchat, classements et succès.</p>
+        <p class="alt-project-desc">Le serveur Node.js (Express, Socket.IO, MongoDB) est hébergé sur Render.com. Ma partie : le panel d'administration (rôles, permissions, journal, sanctions), les modes et règles du Uno avec ses bots, les succès, les profils et badges, les notifications, la modération du tchat (antispam, filtre) et le style néon des salons.</p>
+        <div class="alt-tags">
+          <span class="skill-tag">Node.js</span>
+          <span class="skill-tag">Socket.IO</span>
+          <span class="skill-tag">MongoDB</span>
+          <span class="skill-tag">Render</span>
+          <span class="skill-tag">Git / GitHub</span>
+        </div>
+
+        <div class="alt-project-body">
+          <div class="alt-skills">
+            <p class="alt-skills-label">Compétences débloquées</p>
+                <div class="alt-skill-card">
+                  <p class="alt-skill-code">B1.5</p>
+                  <p class="alt-skill-name">Mettre à disposition des utilisateurs un service informatique</p>
+                  <ul>
+                    <li>Déployer un service</li>
+                    <li>Réaliser les tests d'intégration et d'acceptation d'un service</li>
+                  </ul>
+                </div>
+          </div>
+
+          <div class="alt-carousel">
+            <div class="alt-carousel-track">
+                  <figure class="alt-slide">
+                    <img src="../../images/Realisations/octagames/front-accueil.png" alt="L'accueil : jouer en invité ou avec un compte." loading="lazy">
+                    <figcaption>L'accueil : jouer en invité ou avec un compte.</figcaption>
+                  </figure>
+                  <figure class="alt-slide">
+                    <img src="../../images/Realisations/octagames/front-lobby.png" alt="Le lobby : les jeux, les joueurs en ligne et le tchat global." loading="lazy">
+                    <figcaption>Le lobby : les jeux, les joueurs en ligne et le tchat global.</figcaption>
+                  </figure>
+                  <figure class="alt-slide">
+                    <img src="../../images/Realisations/octagames/front-uno.png" alt="La page du Uno : règles, création d'une salle publique ou privée, salles ouvertes." loading="lazy">
+                    <figcaption>La page du Uno : règles, création d'une salle publique ou privée, salles ouvertes.</figcaption>
+                  </figure>
+                  <figure class="alt-slide">
+                    <img src="../../images/Realisations/octagames/front-succes.png" alt="Le profil et ses succès, classés par jeu." loading="lazy">
+                    <figcaption>Le profil et ses succès, classés par jeu.</figcaption>
+                  </figure>
+                  <figure class="alt-slide">
+                    <img class="code-shot" src="../../images/Realisations/octagames/code-antispam.png" alt="Code : l'antispam des tchats, cinq messages au plus en dix secondes." loading="lazy">
+                    <figcaption>Code : l'antispam des tchats, cinq messages au plus en dix secondes.</figcaption>
+                  </figure>
+            </div>
+            <button class="alt-carousel-btn prev" type="button" aria-label="Image précédente">‹</button>
+            <button class="alt-carousel-btn next" type="button" aria-label="Image suivante">›</button>
+            <div class="alt-carousel-dots"></div>
+          </div>
+        </div>
+      </article>
+
+      <div class="card fade-in" style="margin-top:2rem;">
+        <h3>Résultat / Preuves</h3>
+        <p class="content-text" style="color: var(--white80); line-height: 1.7;">Ce projet me permet de valider des compétences du bloc B1.5, détaillées ci-dessus. Les captures montrent le code et son rendu.</p>
+      </div>
+    </div>
+  </section>
+</main>
+<script>
+  document.querySelectorAll('.alt-carousel').forEach(function (carousel) {
+    var track = carousel.querySelector('.alt-carousel-track');
+    var slides = carousel.querySelectorAll('.alt-slide');
+    var dots = carousel.querySelector('.alt-carousel-dots');
+    var index = 0;
+    slides.forEach(function (_, i) {
+      var dot = document.createElement('button');
+      dot.type = 'button';
+      dot.setAttribute('aria-label', 'Image ' + (i + 1));
+      dot.addEventListener('click', function () { show(i); });
+      dots.appendChild(dot);
+    });
+    function show(i) {
+      index = (i + slides.length) % slides.length;
+      track.style.transform = 'translateX(-' + index * 100 + '%)';
+      dots.querySelectorAll('button').forEach(function (d, j) { d.classList.toggle('active', j === index); });
+    }
+    carousel.querySelector('.prev').addEventListener('click', function () { show(index - 1); });
+    carousel.querySelector('.next').addEventListener('click', function () { show(index + 1); });
+    show(0);
+  });
+</script>
+<script src="../../scrolltop.js"></script>
+</body>
+</html>

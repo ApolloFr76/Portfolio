@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TP Linux – Utilisateurs, groupes et droits | Clément Place – Portfolio</title>
+  <link rel="icon" type="image/svg+xml" href="../../images/favicon-cp.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../style/style.css">
+</head>
+<body>
+<div class="bg-layer"></div>
+<div class="bg-overlay"></div>
+<nav>
+  <a href="../../../index.html" class="nav-brand">CP<span>.</span></a>
+  <ul class="nav-links">
+    <li><a href="../../../index.html">Accueil</a></li>
+    <li><a href="../veille/veille.html">Veille</a></li>
+    <li><a href="../stages/stages.html">Stages / Alternances</a></li>
+    <li><a href="realisations.html" class="active">Réalisations Professionnelles</a></li>
+    <li><a href="../rectorat/rectorat.html">Rectorat</a></li>
+  </ul>
+</nav>
+<main>
+  <section class="section active" style="display:block;">
+    <div class="container">
+      <a href="realisations.html" class="tp-back">← Retour aux réalisations</a>
+
+      <article class="alt-project fade-in">
+        <div class="alt-project-head">
+          <h4>TP Linux – Utilisateurs, groupes et droits</h4>
+          <span class="alt-status">Formation</span>
+        </div>
+        <div class="rc-blocs"><span class="rc-bloc">B1.1</span></div>
+        <p class="alt-project-desc">TP sous Linux : création d'utilisateurs et de groupes, puis gestion des droits d'accès à un dossier et à ses fichiers avec <code>chown</code> et <code>chmod</code>.</p>
+        <p class="alt-project-desc">Le scénario : asterix et obelix (groupe gaulois) accèdent au dossier /village avec des droits différents selon les fichiers, tandis que cesar (groupe romains) n'y a pas accès. Un compte panoramix d'UID 0 sert d'administrateur de secours.</p>
+        <div class="alt-tags">
+          <span class="skill-tag">Linux</span>
+          <span class="skill-tag">Bash</span>
+          <span class="skill-tag">chmod / chown</span>
+          <span class="skill-tag">Utilisateurs et groupes</span>
+        </div>
+
+        <div class="alt-project-body">
+          <div class="alt-skills">
+            <p class="alt-skills-label">Compétences débloquées</p>
+                <div class="alt-skill-card">
+                  <p class="alt-skill-code">B1.1</p>
+                  <p class="alt-skill-name">Gérer le patrimoine informatique</p>
+                  <ul>
+                    <li>Mettre en place et vérifier les niveaux d'habilitation associés à un service</li>
+                  </ul>
+                </div>
+          </div>
+
+          <div class="alt-carousel">
+            <div class="alt-carousel-track">
+                  <figure class="alt-slide">
+                    <img class="code-shot" src="../../images/Realisations/linux-droits/code-utilisateurs-groupes.png" alt="Création des utilisateurs, des groupes gaulois et romains, et d'un compte d'UID 0 pour l'administration de secours." loading="lazy">
+                    <figcaption>Création des utilisateurs, des groupes gaulois et romains, et d'un compte d'UID 0 pour l'administration de secours.</figcaption>
+                  </figure>
+                  <figure class="alt-slide">
+                    <img class="code-shot" src="../../images/Realisations/linux-droits/code-droits.png" alt="Droits sur le dossier /village : propriétaire, groupe et permissions de chaque fichier selon l'utilisateur." loading="lazy">
+                    <figcaption>Droits sur le dossier /village : propriétaire, groupe et permissions de chaque fichier selon l'utilisateur.</figcaption>
+                  </figure>
+            </div>
+            <button class="alt-carousel-btn prev" type="button" aria-label="Image précédente">‹</button>
+            <button class="alt-carousel-btn next" type="button" aria-label="Image suivante">›</button>
+            <div class="alt-carousel-dots"></div>
+          </div>
+        </div>
+      </article>
+
+      <div class="card fade-in" style="margin-top:2rem;">
+        <h3>Résultat / Preuves</h3>
+        <p class="content-text" style="color: var(--white80); line-height: 1.7;">Ce TP me permet de valider des compétences du bloc B1.1, détaillées ci-dessus. Les captures montrent les commandes utilisées.</p>
+      </div>
+    </div>
+  </section>
+</main>
+<script>
+  document.querySelectorAll('.alt-carousel').forEach(function (carousel) {
+    var track = carousel.querySelector('.alt-carousel-track');
+    var slides = carousel.querySelectorAll('.alt-slide');
+    var dots = carousel.querySelector('.alt-carousel-dots');
+    var index = 0;
+    slides.forEach(function (_, i) {
+      var dot = document.createElement('button');
+      dot.type = 'button';
+      dot.setAttribute('aria-label', 'Image ' + (i + 1));
+      dot.addEventListener('click', function () { show(i); });
+      dots.appendChild(dot);
+    });
+    function show(i) {
+      index = (i + slides.length) % slides.length;
+      track.style.transform = 'translateX(-' + index * 100 + '%)';
+      dots.querySelectorAll('button').forEach(function (d, j) { d.classList.toggle('active', j === index); });
+    }
+    carousel.querySelector('.prev').addEventListener('click', function () { show(index - 1); });
+    carousel.querySelector('.next').addEventListener('click', function () { show(index + 1); });
+    show(0);
+  });
+</script>
+<script src="../../scrolltop.js"></script>
+</body>
+</html>

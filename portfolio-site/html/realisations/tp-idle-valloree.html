@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Les Terres de Vallorée – Jeu idle | Clément Place – Portfolio</title>
+  <link rel="icon" type="image/svg+xml" href="../../images/favicon-cp.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../style/style.css">
+</head>
+<body>
+<div class="bg-layer"></div>
+<div class="bg-overlay"></div>
+<nav>
+  <a href="../../../index.html" class="nav-brand">CP<span>.</span></a>
+  <ul class="nav-links">
+    <li><a href="../../../index.html">Accueil</a></li>
+    <li><a href="../veille/veille.html">Veille</a></li>
+    <li><a href="../stages/stages.html">Stages / Alternances</a></li>
+    <li><a href="realisations.html" class="active">Réalisations Professionnelles</a></li>
+    <li><a href="../rectorat/rectorat.html">Rectorat</a></li>
+  </ul>
+</nav>
+<main>
+  <section class="section active" style="display:block;">
+    <div class="container">
+      <a href="realisations.html" class="tp-back">← Retour aux réalisations</a>
+
+      <article class="alt-project fade-in">
+        <div class="alt-project-head">
+          <h4>Les Terres de Vallorée – Jeu idle</h4>
+          <span class="alt-status">Personnel</span>
+        </div>
+        <div class="rc-blocs"><span class="rc-bloc">B1.5</span></div>
+        <p class="alt-project-desc">Jeu idle / clicker en pixel art, conçu et développé seul, jouable dans le navigateur sur ordinateur et sur téléphone : 14 classes, 12 mondes, 96 monstres et 12 boss, métiers, forge et système de renaissance.</p>
+        <p class="alt-project-desc">Le jeu est en ligne sur GitHub Pages. Les comptes, la sauvegarde en ligne et le classement des joueurs reposent sur Supabase, protégé par des règles de sécurité au niveau des lignes (RLS). Des tests automatisés avec Playwright vérifient le fonctionnement du jeu.</p>
+        <p class="alt-project-desc"><a href="https://apollofr76.github.io/Idle-Valloree/" target="_blank" rel="noopener">Jouer en ligne →</a></p>
+        <div class="alt-tags">
+          <span class="skill-tag">JavaScript</span>
+          <span class="skill-tag">HTML / CSS</span>
+          <span class="skill-tag">Supabase</span>
+          <span class="skill-tag">PostgreSQL</span>
+          <span class="skill-tag">Playwright</span>
+          <span class="skill-tag">GitHub Pages</span>
+        </div>
+
+        <div class="alt-project-body">
+          <div class="alt-skills">
+            <p class="alt-skills-label">Compétences débloquées</p>
+                <div class="alt-skill-card">
+                  <p class="alt-skill-code">B1.5</p>
+                  <p class="alt-skill-name">Mettre à disposition des utilisateurs un service informatique</p>
+                  <ul>
+                    <li>Déployer un service</li>
+                    <li>Réaliser les tests d'intégration et d'acceptation d'un service</li>
+                  </ul>
+                </div>
+          </div>
+
+          <div class="alt-carousel">
+            <div class="alt-carousel-track">
+                  <figure class="alt-slide">
+                    <img src="../../images/Realisations/idle-valloree/front-accueil.png" alt="L'écran d'accueil : jouer en invité, se connecter ou créer un compte." loading="lazy">
+                    <figcaption>L'écran d'accueil : jouer en invité, se connecter ou créer un compte.</figcaption>
+                  </figure>
+                  <figure class="alt-slide">
+                    <img src="../../images/Realisations/idle-valloree/front-classes.png" alt="Le choix de la classe parmi les 14 disponibles." loading="lazy">
+                    <figcaption>Le choix de la classe parmi les 14 disponibles.</figcaption>
+                  </figure>
+                  <figure class="alt-slide">
+                    <img src="../../images/Realisations/idle-valloree/front-combat.png" alt="Le combat : le héros frappe seul, les clics et les sorts augmentent les dégâts." loading="lazy">
+                    <figcaption>Le combat : le héros frappe seul, les clics et les sorts augmentent les dégâts.</figcaption>
+                  </figure>
+                  <figure class="alt-slide">
+                    <img class="code-shot" src="../../images/Realisations/idle-valloree/code-validation-sauvegarde.png" alt="Code : un trigger PostgreSQL vérifie chaque sauvegarde envoyée (propriétaire, pseudo, taille, format JSON)." loading="lazy">
+                    <figcaption>Code : un trigger PostgreSQL vérifie chaque sauvegarde envoyée (propriétaire, pseudo, taille, format JSON).</figcaption>
+                  </figure>
+                  <figure class="alt-slide">
+                    <img class="code-shot" src="../../images/Realisations/idle-valloree/code-rls.png" alt="Code : les règles RLS limitent chaque joueur à sa propre sauvegarde." loading="lazy">
+                    <figcaption>Code : les règles RLS limitent chaque joueur à sa propre sauvegarde.</figcaption>
+                  </figure>
+            </div>
+            <button class="alt-carousel-btn prev" type="button" aria-label="Image précédente">‹</button>
+            <button class="alt-carousel-btn next" type="button" aria-label="Image suivante">›</button>
+            <div class="alt-carousel-dots"></div>
+          </div>
+        </div>
+      </article>
+
+      <div class="card fade-in" style="margin-top:2rem;">
+        <h3>Résultat / Preuves</h3>
+        <p class="content-text" style="color: var(--white80); line-height: 1.7;">Ce projet me permet de valider des compétences du bloc B1.5, détaillées ci-dessus. Les captures montrent le code et son rendu.</p>
+      </div>
+    </div>
+  </section>
+</main>
+<script>
+  document.querySelectorAll('.alt-carousel').forEach(function (carousel) {
+    var track = carousel.querySelector('.alt-carousel-track');
+    var slides = carousel.querySelectorAll('.alt-slide');
+    var dots = carousel.querySelector('.alt-carousel-dots');
+    var index = 0;
+    slides.forEach(function (_, i) {
+      var dot = document.createElement('button');
+      dot.type = 'button';
+      dot.setAttribute('aria-label', 'Image ' + (i + 1));
+      dot.addEventListener('click', function () { show(i); });
+      dots.appendChild(dot);
+    });
+    function show(i) {
+      index = (i + slides.length) % slides.length;
+      track.style.transform = 'translateX(-' + index * 100 + '%)';
+      dots.querySelectorAll('button').forEach(function (d, j) { d.classList.toggle('active', j === index); });
+    }
+    carousel.querySelector('.prev').addEventListener('click', function () { show(index - 1); });
+    carousel.querySelector('.next').addEventListener('click', function () { show(index + 1); });
+    show(0);
+  });
+</script>
+<script src="../../scrolltop.js"></script>
+</body>
+</html>

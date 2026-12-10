@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>TP Injection SQL &amp; requêtes préparées | Clément Place – Portfolio</title>
+  <title>TP Déployer un service – Site e-commerce | Clément Place – Portfolio</title>
   <link rel="icon" type="image/svg+xml" href="../../images/favicon-cp.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
@@ -29,34 +29,28 @@
 
       <article class="alt-project fade-in">
         <div class="alt-project-head">
-          <h4>TP Injection SQL &amp; requêtes préparées</h4>
+          <h4>TP Déployer un service – Site e-commerce</h4>
           <span class="alt-status">Formation</span>
         </div>
-        <div class="rc-blocs"><span class="rc-bloc">B1.3</span><span class="rc-bloc">B1.5</span></div>
-        <p class="alt-project-desc">Dans ce TP, j'ai testé des tentatives d'injection SQL (par exemple ' OR '1'='1) sur un formulaire de connexion PHP, et protégé les requêtes de deux façons : l'échappement des saisies avec mysqli_real_escape_string, puis les requêtes préparées avec PDO.</p>
-        <p class="alt-project-desc">J'ai complété ce travail par une recherche sur le Top 10 OWASP afin de comprendre les principales vulnérabilités des applications web.</p>
+        <div class="rc-blocs"><span class="rc-bloc">B1.5</span></div>
+        <p class="alt-project-desc">Déploiement d'un site e-commerce en PHP / MySQL sur le thème des jeux vidéo : une page liste les produits de la base de données, une autre affiche le détail d'un produit.</p>
+        <p class="alt-project-desc">La base <code>ecommerce</code> a été importée sur un serveur Ubuntu (MySQL 8 et phpMyAdmin), puis le site a été testé page par page pour vérifier l'affichage des produits.</p>
         <div class="alt-tags">
           <span class="skill-tag">PHP</span>
-          <span class="skill-tag">PDO</span>
           <span class="skill-tag">MySQL</span>
-          <span class="skill-tag">OWASP</span>
-          <span class="skill-tag">Sécurité</span>
+          <span class="skill-tag">phpMyAdmin</span>
+          <span class="skill-tag">Ubuntu</span>
+          <span class="skill-tag">HTML / CSS</span>
         </div>
 
         <div class="alt-project-body">
           <div class="alt-skills">
             <p class="alt-skills-label">Compétences débloquées</p>
                 <div class="alt-skill-card">
-                  <p class="alt-skill-code">B1.3</p>
-                  <p class="alt-skill-name">Développer la présence en ligne de l'organisation</p>
-                  <ul>
-                    <li>Participer à l'évolution d'un site Web exploitant les données de l'organisation</li>
-                  </ul>
-                </div>
-                <div class="alt-skill-card">
                   <p class="alt-skill-code">B1.5</p>
                   <p class="alt-skill-name">Mettre à disposition des utilisateurs un service informatique</p>
                   <ul>
+                    <li>Déployer un service</li>
                     <li>Réaliser les tests d'intégration et d'acceptation d'un service</li>
                   </ul>
                 </div>
@@ -65,20 +59,20 @@
           <div class="alt-carousel">
             <div class="alt-carousel-track">
                   <figure class="alt-slide">
-                    <img class="code-shot" src="../../images/Realisations/injection-sql/code-connexion-echappement.png" alt="Code : connexion avec mysqli_real_escape_string, qui échappe les caractères spéciaux saisis." loading="lazy">
-                    <figcaption>Code : connexion avec mysqli_real_escape_string, qui échappe les caractères spéciaux saisis.</figcaption>
+                    <img src="../../images/Realisations/deployer-service/front-liste-produits.png" alt="Page d'accueil : les produits de la table products affichés en cartes, avec leur image et leur prix." loading="lazy">
+                    <figcaption>Page d'accueil : les produits de la table products affichés en cartes, avec leur image et leur prix.</figcaption>
                   </figure>
                   <figure class="alt-slide">
-                    <img src="../../images/Realisations/injection-sql/front-injection-non-preparee.png" alt="Rendu : la tentative d'injection ' OR '1'='1 est neutralisée (les apostrophes sont échappées), la connexion est refusée." loading="lazy">
-                    <figcaption>Rendu : la tentative d'injection ' OR '1'='1 est neutralisée (les apostrophes sont échappées), la connexion est refusée.</figcaption>
+                    <img src="../../images/Realisations/deployer-service/front-fiche-produit.png" alt="Page produit : le détail d'un produit, choisi par son identifiant dans l'adresse (product.php?id=2)." loading="lazy">
+                    <figcaption>Page produit : le détail d'un produit, choisi par son identifiant dans l'adresse (product.php?id=2).</figcaption>
                   </figure>
                   <figure class="alt-slide">
-                    <img class="code-shot" src="../../images/Realisations/injection-sql/code-connexion-preparee.png" alt="Code : la même connexion avec une requête préparée PDO et les marqueurs :login et :password." loading="lazy">
-                    <figcaption>Code : la même connexion avec une requête préparée PDO et les marqueurs :login et :password.</figcaption>
+                    <img class="code-shot" src="../../images/Realisations/deployer-service/code-connexion.png" alt="Code : connexion à la base ecommerce avec mysqli, incluse dans l'en-tête de chaque page." loading="lazy">
+                    <figcaption>Code : connexion à la base ecommerce avec mysqli, incluse dans l'en-tête de chaque page.</figcaption>
                   </figure>
                   <figure class="alt-slide">
-                    <img src="../../images/Realisations/injection-sql/front-injection-preparee.png" alt="Rendu : avec la requête préparée, la saisie n'est jamais interprétée comme du SQL, la connexion est refusée." loading="lazy">
-                    <figcaption>Rendu : avec la requête préparée, la saisie n'est jamais interprétée comme du SQL, la connexion est refusée.</figcaption>
+                    <img class="code-shot" src="../../images/Realisations/deployer-service/code-liste-produits.png" alt="Code : requête SELECT sur la table products et boucle d'affichage des cartes produits." loading="lazy">
+                    <figcaption>Code : requête SELECT sur la table products et boucle d'affichage des cartes produits.</figcaption>
                   </figure>
             </div>
             <button class="alt-carousel-btn prev" type="button" aria-label="Image précédente">‹</button>
@@ -90,7 +84,7 @@
 
       <div class="card fade-in" style="margin-top:2rem;">
         <h3>Résultat / Preuves</h3>
-        <p class="content-text" style="color: var(--white80); line-height: 1.7;">Ce TP me permet de valider des compétences des blocs B1.3 et B1.5, détaillées ci-dessus. Les captures montrent le code et son rendu.</p>
+        <p class="content-text" style="color: var(--white80); line-height: 1.7;">Ce TP me permet de valider des compétences du bloc B1.5, détaillées ci-dessus. Les captures montrent le code et son rendu.</p>
       </div>
     </div>
   </section>
